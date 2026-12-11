@@ -1,6 +1,8 @@
 package com.example.dineflow;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -19,6 +21,24 @@ public class MainActivity extends AppCompatActivity {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
+        });
+        Button btnManager = findViewById(R.id.btnManager);
+        Button btnChef = findViewById(R.id.btnChef);
+        Button btnWaiter = findViewById(R.id.btnWaiter);
+
+        btnManager.setOnClickListener(v -> {
+            startActivity(new Intent(MainActivity.this,
+                    ManagerActivity.class));
+        });
+
+        btnChef.setOnClickListener(v -> {
+            startActivity(new Intent(MainActivity.this,
+                    ChefActivity.class));
+        });
+
+        btnWaiter.setOnClickListener(v -> {
+            startActivity(new Intent(MainActivity.this,
+                    WaiterActivity.class));
         });
     }
 }

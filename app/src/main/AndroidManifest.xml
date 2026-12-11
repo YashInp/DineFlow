@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.DineFlow">
         <activity
+            android:name=".WaiterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RestaurantCodeActivity"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="false" />
         <activity
